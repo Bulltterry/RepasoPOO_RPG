@@ -1,0 +1,14 @@
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\bin\Debug\net10.0\Tarea1personjes.exe
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\bin\Debug\net10.0\Tarea1personjes.deps.json
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\bin\Debug\net10.0\Tarea1personjes.runtimeconfig.json
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\bin\Debug\net10.0\Tarea1personjes.dll
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\bin\Debug\net10.0\Tarea1personjes.pdb
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\obj\Debug\net10.0\Tarea1personjes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\obj\Debug\net10.0\Tarea1personjes.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\obj\Debug\net10.0\Tarea1personjes.AssemblyInfo.cs
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\obj\Debug\net10.0\Tarea1personjes.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\obj\Debug\net10.0\Tarea1personjes.dll
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\obj\Debug\net10.0\refint\Tarea1personjes.dll
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\obj\Debug\net10.0\Tarea1personjes.pdb
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\obj\Debug\net10.0\Tarea1personjes.genruntimeconfig.cache
+C:\Users\PC\Desktop\Docs\TaresPrograUWU\Tarea1personjes\obj\Debug\net10.0\ref\Tarea1personjes.dll
